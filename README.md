@@ -38,7 +38,7 @@ Dibangun dengan **PHP 8 (tanpa framework) + MySQL/MariaDB + HTML/CSS/JS murni**.
 
 - PHP 8.1 atau lebih baru dengan ekstensi `pdo_mysql`, `fileinfo`, `gd`, `mbstring`
 - MySQL 8.0+ atau MariaDB 10.5+
-- Apache (XAMPP/Laragon cocok). File `.htaccess` memakai `mod_rewrite` dan `mod_authz_core` jika tersedia
+- Apache (XAMPP atau Laragon). File `.htaccess` memakai `mod_rewrite` dan `mod_authz_core` jika tersedia. Nginx perlu aturan tambahan (lihat bagian Laragon)
 
 ---
 
@@ -59,6 +59,40 @@ Dibangun dengan **PHP 8 (tanpa framework) + MySQL/MariaDB + HTML/CSS/JS murni**.
 
 5. Pastikan folder `storage/uploads/` dapat ditulis oleh PHP. Di Linux: `chmod -R 775 storage/uploads`.
 6. Buka `http://localhost/UnderDawg/`.
+
+## Cara memasang (Laragon)
+
+1. Salin folder proyek ke `C:\laragon\www\UnderDawg`.
+2. Buka Laragon, klik **Start All** (Apache + MySQL/MariaDB). Disarankan memakai **Apache**, bukan Nginx (lihat catatan di bawah).
+3. Impor database: klik kanan ikon Laragon, **Database**, lalu **phpMyAdmin** atau **HeidiSQL** (bawaan Laragon). Impor `database/schema.sql`. Lewat terminal Laragon juga bisa:
+
+   ```bash
+   mysql -u root < C:\laragon\www\UnderDawg\database\schema.sql
+   ```
+
+   User bawaan Laragon adalah `root` tanpa password, sama dengan nilai bawaan di `includes/config.php`, jadi tidak perlu mengubah apa pun.
+4. Pastikan ekstensi PHP aktif: menu Laragon, **PHP**, **Extensions**, centang `pdo_mysql`, `fileinfo`, `mbstring` (biasanya sudah aktif).
+5. Buka salah satu alamat ini:
+   - `http://localhost/UnderDawg/`
+   - `http://UnderDawg.test/` (Laragon membuat host virtual otomatis dari nama folder; jika tidak muncul, klik kanan Laragon, **Apache**, **Reload**, atau **Menu > Tools > Auto virtual hosts**).
+   
+   Kedua alamat berfungsi karena URL dasar dihitung otomatis.
+
+Akun admin dan peringatan `DROP TABLE` sama seperti di bagian XAMPP.
+
+### Catatan penting: Apache vs Nginx
+
+Perlindungan folder `storage/`, `includes/`, dan `database/` memakai `.htaccess`, yang **hanya dibaca Apache**. Jika Laragon kamu berjalan dengan **Nginx**, file itu diabaikan dan berkas unggahan serta skema database bisa diakses langsung lewat URL. Pilih salah satu:
+
+- Ganti ke Apache: menu Laragon, **Preferences**, **Services & Ports**, pilih Apache.
+- Atau tetap Nginx dan tambahkan aturan ini ke blok `server` pada host virtual (belum saya uji di Nginx):
+
+  ```nginx
+  location ~ ^/(UnderDawg/)?(storage|includes|database)/ { deny all; return 404; }
+  location ~ ^/(UnderDawg/)?\.ht { deny all; }
+  ```
+
+  Sesuaikan awalan `UnderDawg/` jika proyek ada di root host virtual.
 
 ### Akun admin bawaan
 
