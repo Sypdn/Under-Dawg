@@ -1,0 +1,9 @@
+.page-error-container {
+  max-width: 620px;
+}
+
+.page-error-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}

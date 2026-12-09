@@ -1,0 +1,14 @@
+# Deny all direct web access to uploaded files; serve via preview_file.php or download_design.php
+<IfModule mod_authz_core.c>
+    Require all denied
+</IfModule>
+<IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+</IfModule>
+
+<FilesMatch "\.(php|phtml|php3|php4|php5|phps|cgi|pl|py|sh|exe)$">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+</FilesMatch>

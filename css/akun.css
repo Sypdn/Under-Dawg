@@ -1,0 +1,8 @@
+.account-layout {
+  align-items: start;
+}
+
+.account-design-preview {
+  border: 1px solid var(--border-line);
+  border-radius: 4px;
+}

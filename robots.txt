@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+Disallow: /includes/
+Disallow: /database/
+Disallow: /storage/
+Disallow: /keranjang.php
+Disallow: /akun.php
+
+Sitemap: /sitemap.xml

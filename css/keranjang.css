@@ -1,0 +1,71 @@
+.cart-empty-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.cart-item-details,
+.cart-quantity-form {
+  display: flex;
+  align-items: center;
+}
+
+.cart-item-details {
+  gap: 0.75rem;
+}
+
+.cart-design-preview {
+  border: 1px solid var(--border-ink);
+  border-radius: 4px;
+  object-fit: cover;
+}
+
+.cart-shirt-color {
+  display: inline-block;
+  width: 44px;
+  height: 48px;
+  flex: 0 0 44px;
+  border: 1.5px solid var(--border-ink);
+  border-radius: 4px;
+}
+
+.cart-quantity-form {
+  gap: 0.35rem;
+}
+
+.cart-quantity-input {
+  width: 72px;
+  min-height: 44px;
+  padding: 0.35rem;
+}
+
+.checkout-heading {
+  font-size: 1.25rem;
+}
+
+.checkout-totals {
+  border-top: 1.5px solid var(--border-ink);
+  padding-top: 0.85rem;
+}
+
+.checkout-total-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.35rem;
+}
+
+.checkout-shipping-row {
+  margin-bottom: 0.5rem;
+}
+
+.checkout-grand-total {
+  font-size: 1.15rem;
+  border-top: 1px dashed var(--border-line);
+  padding-top: 0.5rem;
+}
+
+.checkout-total-value {
+  color: var(--accent);
+}

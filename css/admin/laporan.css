@@ -1,0 +1,20 @@
+.report-filter,
+.report-total-card {
+  margin-bottom: 1.5rem;
+}
+
+.report-filter-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.report-end-date {
+  flex: 1;
+}
+
+.report-total-value {
+  font-size: 1.65rem;
+  margin: 0.25rem 0 0;
+  color: var(--accent);
+}

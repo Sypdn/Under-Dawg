@@ -1,0 +1,35 @@
+.order-filter {
+  margin-bottom: 1.5rem;
+}
+
+.order-filter-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.admin-order-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.admin-order-code {
+  font-size: 1rem;
+}
+
+.admin-order-items {
+  margin: 0.75rem 0 1rem;
+  padding-left: 1.25rem;
+}
+
+.admin-order-item {
+  margin-bottom: 0.35rem;
+}
+
+.admin-order-update {
+  border-top: 1px solid var(--border-line);
+  padding-top: 1rem;
+}

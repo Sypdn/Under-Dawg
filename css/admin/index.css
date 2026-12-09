@@ -1,0 +1,16 @@
+.admin-metrics {
+  margin-bottom: 2rem;
+}
+
+.admin-metric-value {
+  font-size: 1.75rem;
+  margin: 0.35rem 0 0;
+}
+
+.admin-metric-highlight {
+  color: var(--accent);
+}
+
+.admin-metric-revenue {
+  font-size: 1.45rem;
+}

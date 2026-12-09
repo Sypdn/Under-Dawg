@@ -1,0 +1,11 @@
+.auth-container {
+  max-width: 520px;
+}
+
+.auth-register-container {
+  max-width: 540px;
+}
+
+.auth-footer {
+  margin: 1.25rem 0 0;
+}

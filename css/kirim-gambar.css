@@ -1,0 +1,21 @@
+.upload-layout {
+  align-items: start;
+}
+
+.dropzone-instructions {
+  margin: 0;
+  font-weight: 700;
+}
+
+.dropzone-recommendation {
+  margin: 0.35rem 0;
+}
+
+.file-selection-info {
+  margin-top: 0.65rem;
+  color: var(--accent);
+}
+
+.upload-checklist-title {
+  font-size: 1.25rem;
+}

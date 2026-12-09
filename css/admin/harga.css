@@ -1,0 +1,9 @@
+.pricing-table {
+  margin-bottom: 1.25rem;
+}
+
+.pricing-input {
+  width: 140px;
+  min-height: 44px;
+  padding: 0.4rem;
+}

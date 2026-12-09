@@ -1,0 +1,8 @@
+.home-product-title {
+  margin-top: 0.35rem;
+}
+
+.platen-swatch-btn[data-platen-color="#181715"] { background-color: #181715; }
+.platen-swatch-btn[data-platen-color="#FAF8F4"] { background-color: #FAF8F4; }
+.platen-swatch-btn[data-platen-color="#244235"] { background-color: #244235; }
+.platen-swatch-btn[data-platen-color="#8F321E"] { background-color: #8F321E; }

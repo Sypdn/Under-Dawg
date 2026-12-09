@@ -1,0 +1,15 @@
+.admin-product-form-title {
+  font-size: 1.2rem;
+}
+
+.admin-product-price-form {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.admin-product-price-input {
+  width: 110px;
+  min-height: 44px;
+  padding: 0.35rem;
+}

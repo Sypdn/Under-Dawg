@@ -1,0 +1,22 @@
+body {
+  margin: 0;
+  padding: 2rem;
+  background: #F6F3EC;
+  color: #181715;
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+}
+
+.box {
+  max-width: 640px;
+  margin: 2rem auto;
+  padding: 1.75rem;
+  background: #FFFFFF;
+  border: 2px solid #181715;
+}
+
+code {
+  padding: 0.15rem 0.4rem;
+  background: #ECE6DA;
+  font-size: 0.9em;
+}

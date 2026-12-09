@@ -1,0 +1,41 @@
+.tracking-search {
+  margin-bottom: 2rem;
+}
+
+.tracking-search-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.tracking-search-hint {
+  margin-top: 0.5rem;
+}
+
+.tracking-layout {
+  align-items: start;
+}
+
+.tracking-order-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.tracking-order-code {
+  margin: 0;
+}
+
+.tracking-proof {
+  margin: 1rem 0;
+}
+
+.tracking-items-heading {
+  margin-top: 1.5rem;
+}
+
+.tracking-log-note {
+  margin: 0.25rem 0 0;
+}
